@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Labarator8.4/Labarator8.4.vcxproj" Id="e003bb90-339f-4488-9976-24fd325f735a" />
+</Solution>
