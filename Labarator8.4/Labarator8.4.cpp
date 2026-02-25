@@ -61,4 +61,4 @@ int main() {
     tail = nullptr;
 
     return 0;
-}
+}//проверка
